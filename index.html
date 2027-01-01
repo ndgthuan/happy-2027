@@ -1,0 +1,193 @@
+<!-- d:\Studybase\projects\new-year-pixel\index.html -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chúc Mừng Năm Mới 2027 ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Pixelify+Sans:wght@500;600;700&family=VT323&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- Crisp Pixel Art Sky & Rooftop World -->
+  <canvas id="pixel-scene" aria-label="Bầu trời đêm pháo hoa pixel art"></canvas>
+
+  <!-- Subtle Pixel Vignette & Scanline Atmosphere -->
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <!-- Top Pixel Control Bar -->
+  <header class="top-bar">
+    <div class="pixel-badge status-badge" id="status-badge">
+      <span class="pixel-dot"></span>
+      <span id="status-text">ĐÊM GIAO THỪA 2026 → 2027</span>
+    </div>
+
+    <div class="top-controls">
+      <button type="button" class="pixel-btn btn-small" id="btn-sound" aria-pressed="true" title="Bật/tắt âm thanh pháo bông và mở thư">
+        🔊 Âm thanh: Bật
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Centerpiece -->
+  <main class="stage">
+    <section class="hero-card" aria-live="polite">
+      <div class="hero-ribbon" id="hero-ribbon">★ COUNTDOWN TO 2027 ★</div>
+
+      <h1 class="hero-title" id="hero-title">
+        Chờ Đón Năm Mới <span class="year-glow" id="year-display">2027</span>
+      </h1>
+
+      <p class="hero-subtitle" id="hero-subtitle">
+        Gửi tới <span class="friend-highlight" id="friend-name-inline">cô bạn đáng yêu nhất</span> — cùng ngắm pháo hoa đón năm mới nhé!
+      </p>
+
+      <!-- 4-Unit Pixel Countdown Grid -->
+      <div class="countdown-grid" id="countdown-grid" role="timer" aria-label="Đếm ngược năm mới">
+        <div class="time-box">
+          <div class="time-value" id="cd-days">00</div>
+          <div class="time-label">NGÀY</div>
+        </div>
+        <div class="time-sep" aria-hidden="true">:</div>
+        <div class="time-box">
+          <div class="time-value" id="cd-hours">00</div>
+          <div class="time-label">GIỜ</div>
+        </div>
+        <div class="time-sep" aria-hidden="true">:</div>
+        <div class="time-box">
+          <div class="time-value" id="cd-minutes">00</div>
+          <div class="time-label">PHÚT</div>
+        </div>
+        <div class="time-sep" aria-hidden="true">:</div>
+        <div class="time-box">
+          <div class="time-value" id="cd-seconds">00</div>
+          <div class="time-label">GIÂY</div>
+        </div>
+      </div>
+
+      <!-- Celebration Banner (Shown at 00:00:00) -->
+      <div class="celebration-banner hidden" id="celebration-banner">
+        <div class="celebration-main">✦ HAPPY NEW YEAR 2027 ✦</div>
+        <div class="celebration-sub">Chúc năm mới rực rỡ, bình an và thật nhiều nụ cười!</div>
+      </div>
+
+      <!-- Interactive Pixel Actions -->
+      <div class="action-row">
+        <button type="button" class="pixel-btn btn-envelope hidden" id="btn-open-letter">
+          <span class="envelope-icon" aria-hidden="true">
+            <svg viewBox="0 0 18 14" width="28" height="22" shape-rendering="crispEdges">
+              <rect x="1" y="1" width="16" height="12" fill="#fff1d6" />
+              <rect x="0" y="1" width="1" height="12" fill="#4a2c40" />
+              <rect x="17" y="1" width="1" height="12" fill="#4a2c40" />
+              <rect x="1" y="0" width="16" height="1" fill="#4a2c40" />
+              <rect x="1" y="13" width="16" height="1" fill="#4a2c40" />
+              <rect x="1" y="2" width="16" height="1" fill="#f7d5a8" />
+              <rect x="2" y="3" width="2" height="1" fill="#4a2c40" />
+              <rect x="14" y="3" width="2" height="1" fill="#4a2c40" />
+              <rect x="4" y="4" width="2" height="1" fill="#4a2c40" />
+              <rect x="12" y="4" width="2" height="1" fill="#4a2c40" />
+              <rect x="6" y="5" width="2" height="1" fill="#4a2c40" />
+              <rect x="10" y="5" width="2" height="1" fill="#4a2c40" />
+              <!-- Pixel Heart Seal -->
+              <rect x="7" y="5" width="1" height="1" fill="#ff5c8a" />
+              <rect x="10" y="5" width="1" height="1" fill="#ff5c8a" />
+              <rect x="6" y="6" width="6" height="2" fill="#ff5c8a" />
+              <rect x="7" y="8" width="4" height="1" fill="#ff5c8a" />
+              <rect x="8" y="9" width="2" height="1" fill="#e6396b" />
+              <rect x="7" y="6" width="1" height="1" fill="#ffc2d4" />
+            </svg>
+          </span>
+          <span>Mở Thư Chúc Năm Mới</span>
+        </button>
+
+        <button type="button" class="pixel-btn btn-wishes" id="btn-open-jar">
+          <span>★ Hũ Điều Ước 2027</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Subtle Hint Bar near the Pixel Rooftop Cat -->
+  <footer class="bottom-hint" id="bottom-hint">
+    Chạm bất kỳ đâu để bật âm thanh pháo bông • Vuốt ve chú mèo nhỏ trên lan can 🐾
+  </footer>
+
+  <!-- Heartfelt Pixel Letter Modal -->
+  <div class="modal-backdrop hidden" id="letter-modal" role="dialog" aria-modal="true" aria-labelledby="letter-heading">
+    <div class="pixel-window letter-window">
+      <div class="window-header">
+        <div class="window-title" id="letter-heading">✉ THƯ GỬI NĂM MỚI 2027</div>
+        <button type="button" class="pixel-close" id="btn-close-letter" aria-label="Đóng thư">✕</button>
+      </div>
+
+      <div class="letter-body">
+        <div class="letter-deco">
+          <svg viewBox="0 0 24 24" width="44" height="44" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="10" y="2" width="4" height="4" fill="#ffb7d5" />
+            <rect x="10" y="18" width="4" height="4" fill="#ffb7d5" />
+            <rect x="2" y="10" width="4" height="4" fill="#ffb7d5" />
+            <rect x="18" y="10" width="4" height="4" fill="#ffb7d5" />
+            <rect x="5" y="5" width="4" height="4" fill="#ff8fb8" />
+            <rect x="15" y="5" width="4" height="4" fill="#ff8fb8" />
+            <rect x="5" y="15" width="4" height="4" fill="#ff8fb8" />
+            <rect x="15" y="15" width="4" height="4" fill="#ff8fb8" />
+            <rect x="8" y="8" width="8" height="8" fill="#ffd86b" />
+            <rect x="10" y="10" width="4" height="4" fill="#fff3b0" />
+          </svg>
+          <div>
+            <div class="letter-to" id="letter-to">Gửi cô bạn nhỏ thân thương,</div>
+            <div class="letter-date" id="letter-date">Đêm Giao Thừa • 31.12.2026 → 01.01.2027</div>
+          </div>
+        </div>
+
+        <div class="letter-scroll" id="letter-scroll">
+          <div class="letter-text" id="letter-text"></div>
+          <span class="type-cursor" id="type-cursor" aria-hidden="true">▌</span>
+        </div>
+
+        <div class="letter-signature hidden" id="letter-signature">
+          <span id="signature-line">Thương chúc mọi điều dịu dàng nhất tới cậu,</span>
+          <strong id="sender-name-display">— Từ người bạn luôn ủng hộ cậu ✦</strong>
+        </div>
+
+        <div class="window-footer">
+          <button type="button" class="pixel-btn btn-small" id="btn-skip-type">Hiện hết thư</button>
+          <button type="button" class="pixel-btn btn-small" id="btn-replay-type">Đọc lại từ đầu</button>
+          <button type="button" class="pixel-btn btn-small btn-pink" id="btn-send-hearts">Gửi mưa tim ♥</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lucky Pixel Wish Jar Modal -->
+  <div class="modal-backdrop hidden" id="jar-modal" role="dialog" aria-modal="true" aria-labelledby="jar-heading">
+    <div class="pixel-window jar-window">
+      <div class="window-header">
+        <div class="window-title" id="jar-heading">★ HŨ ĐIỀU ƯỚC NĂM MỚI 2027</div>
+        <button type="button" class="pixel-close" id="btn-close-jar" aria-label="Đóng hũ điều ước">✕</button>
+      </div>
+
+      <div class="jar-body">
+        <p class="jar-intro">
+          Chọn một chiếc bùa may mắn bên dưới để mở khóa lời chúc đặc biệt dành riêng cho năm 2027 của cậu nhé!
+        </p>
+
+        <div class="charm-grid" id="charm-grid"></div>
+
+        <div class="wish-reveal-box" id="wish-reveal-box">
+          <div class="wish-reveal-tag" id="wish-reveal-tag">CHỌN MỘT LÁ BÙA</div>
+          <div class="wish-reveal-text" id="wish-reveal-text">
+            Mỗi chiếc bùa pixel đều cất giấu một lời chúc nhỏ ấm áp cho 365 ngày sắp tới của cậu ✨
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
